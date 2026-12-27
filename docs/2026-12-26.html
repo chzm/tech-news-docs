@@ -1,0 +1,209 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-12-26日报 · 技术资讯</title><link rel="stylesheet" href="news.css"><script defer src="news.js"></script></head><body><header><a class="brand" href="index.html"><i></i>技术资讯</a><a href="index.html#archive">往期归档</a><button id="theme">切换明暗</button></header><main><div class="reading"><aside><small>本期目录</small><a href="#s0">今日必读 TOP 3</a><a href="#s1">趋势洞察</a><a href="#s2">历史关联</a><a href="#s3">五栏速览</a><a href="#s4">全球热点资讯</a><a href="#s5">GitHub 热点</a><a href="#s6">AI 前沿</a><a href="#s7">创新产品</a><a href="#s8">科技人物</a><a href="#s9">数据说明</a><a href="https://github.com/chzm/tech-news-docs/blob/main/docs/2026-12-26.md">Markdown 原稿 ↗</a></aside><article><small>2026-12-26　 /　 日报</small><h1>技术资讯日报</h1><p>统计范围（北京时间）　2026-12-25 08:00 至 2026-12-26 08:00　｜　五个方向 · 25 条</p>
+<p>Ruby 4.1 发布了官方 Windows 二进制包。当天，两个编译器项目也带来了不同选择。Natalie 的开发者回顾了六年的兼容性工作，Zr 则展示了如何用 Ruby 编译自身。</p>
+<p>准备给模型升级的团队，可以先问一句，原来答对的题，这次还答得对吗？一项后训练研究发现，平均分变化不大时，具体知识点的答对率也可能上下波动。把这件事放到实际项目中，意味着验收时要保留单题记录。</p>
+<h2 id="s0">今日必读 TOP 3</h2><ol>
+<li>
+<p><strong>Ruby 4.1 正式发布，Windows 用户也能用上 YJIT</strong>　Windows 开发者可以直接试用官方版本。准备升级时，先看即时编译和垃圾回收的变化。</p>
+</li>
+<li>
+<p><strong>模型总分没变，答对的题却可能换了一批</strong>　两版模型的总分相同，答对的可能不是同一批题。升级验收值得多留一份逐题对照表。</p>
+</li>
+<li>
+<p><strong>Rejigged 让旧积木有了新拼法</strong>　拿一套旧积木试试生成式设计。零件有限，模型画出来的东西还得真的能拼起来。</p>
+</li>
+</ol>
+<h2 id="s1">趋势洞察</h2><p><strong>Ruby 的三条执行路线</strong>　官方版本继续改进即时编译。Natalie 尝试提前编译，Zr 则直接生成 ARM64 汇编。三者关注的分别是运行时表现、语言兼容性和生成原生程序的路径，不能仅凭演示判断谁更快。</p>
+<p>相关条目　Ruby 4.1 正式发布，Windows 用户也能用上 YJIT、Tim Morgan 回顾六年 Ruby 编译器开发、Ryan Seys 用 Ruby 写出能编译自身的编译器</p>
+<p><strong>模型升级，留住每一次测试的记录</strong>　事实记忆研究发现总分会掩盖单题变化。MLflow 提供了保留实验过程的工具。对团队而言，下一次升级前可以先保存一组真实问题、原始回答和工具调用记录。</p>
+<p>相关条目　模型总分没变，答对的题却可能换了一批、用 MLflow 追踪一次智能体调用</p>
+<p><strong>像素游戏的工具开始分工</strong>　Microsprite 专注逐帧绘制，Pixel Art Studio 则把美术、逻辑和发布串在一起。只想调整动作时用前者，想快速试玩完整创意时可考察后者。</p>
+<p>相关条目　Microsprite 在网页里画逐帧动画、在浏览器里拼装像素游戏</p>
+<h2 id="s2">历史关联</h2><p>过去 30 天可查到 4 份日报（12-22、12-23、12-24、12-25）。仅对照已归档内容。</p>
+<p><a href="2026-12-25.html">2026-12-25 · 项目追踪</a>　让编程助手在不同页面沿用同一套设计规则。前一期引用的榜单记录当日新增 1,267 星，本期为 1,963 星。相邻两期的变化只能说明短期关注度。</p>
+<p><a href="2026-12-23.html">2026-12-23 · 评测对照</a>　模型总分没变，答对的题却可能换了一批。上一期案例说明标准答案可能不全，这次则发现平均值会掩盖单题变化。两种误差需要分开排查。</p>
+<p><a href="2026-12-23.html">2026-12-23 · 开发流程</a>　阿里把规则检查与模型审查放进同一条流程。前一期关注修改前怎样理解代码，这次看提交后如何把规则检查和模型意见放在同一处。</p>
+<h2 id="s3">五栏速览</h2><table>
+<thead>
+<tr>
+<th>栏目</th>
+<th>本栏头条</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🌍 全球热点资讯</td>
+<td>Ruby 4.1 正式发布，Windows 用户也能用上 YJIT</td>
+</tr>
+<tr>
+<td>🔥 GitHub 热点</td>
+<td>把编程助手带到手机上</td>
+</tr>
+<tr>
+<td>🧠 AI 前沿</td>
+<td>长文本生成反复绕圈，问题可能出在缓存切换</td>
+</tr>
+<tr>
+<td>🚀 创新产品</td>
+<td>Rejigged 让旧积木有了新拼法</td>
+</tr>
+<tr>
+<td>👤 科技人物</td>
+<td>Simon Willison 公开自己的插件发布流程</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="s4">全球热点资讯</h2><section id="story1"><small>NO. 01</small><h3>Ruby 4.1 正式发布，Windows 用户也能用上 YJIT</h3><p>Ruby 团队为 Windows 提供可直接安装使用的官方二进制包和 YJIT 支持，同时改进了另一套即时编译器 ZJIT，垃圾回收也能按 Ractor 分开运行。</p>
+<blockquote>
+<p><strong>影响</strong>　维护跨平台项目的团队可以把 Windows 加进性能回归测试。　<strong>背景</strong> 同一套程序在不同系统上，过去能启用的编译选项并不相同。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.3" aria-label="编辑评分"></meter> 编辑评分 8.3/10　Hacker News 帖子积分 136，2 条评论。 <a href="https://news.ycombinator.com/item?id=51049178">热度依据</a></p>
+<p>北京时间 2026-12-25 21:10　<a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">原文</a></p>
+</section><section id="story2"><small>NO. 02</small><h3>Freenet 发布 1.0，尝试让实时应用摆脱中心服务器</h3><p>Freenet 把应用运行所需的状态分散在网络节点之间。开发者可以在这套网络上构建实时应用，减少对单一服务器的依赖。</p>
+<blockquote>
+<p><strong>影响</strong>　小团队可以用多人协作功能试验断线后的数据同步。　<strong>背景</strong> 中心服务便于统一维护，分布式应用则要处理节点随时离线的问题。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.2" aria-label="编辑评分"></meter> 编辑评分 8.2/10　Hacker News 帖子积分 896，303 条评论。 <a href="https://news.ycombinator.com/item?id=51052051">热度依据</a></p>
+<p>北京时间 2026-12-26 02:01　<a href="https://freenet.org/about/news/freenet-1-0/">原文</a></p>
+</section><section id="story3"><small>NO. 03</small><h3>日本肯德基披露会员数据可能外泄，涉及上限约 1745 万人</h3><p>日本肯德基公告称，外部云服务在十二月十八日遭到未经授权的访问，次日发现有人提取数据。公告给出的是可能受影响的会员规模上限。</p>
+<blockquote>
+<p><strong>影响</strong>　评估事件范围时，要区分可能涉及的记录与确认外泄的记录。　<strong>背景</strong> 会员应用即使正常运行，外部供应商保存的数据也可能受到影响。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.0" aria-label="编辑评分"></meter> 编辑评分 8.0/10　Hacker News 帖子积分 243，169 条评论。 <a href="https://news.ycombinator.com/item?id=51048325">热度依据</a></p>
+<p>北京时间 2026-12-25 19:12　<a href="https://japan.kfc.co.jp/news_release/8208">原文</a></p>
+</section><section id="story4"><small>NO. 04</small><h3>Coinbase 确认公司资金被盗，损失金额仍待核实</h3><p>据 Crypto.news 报道，Coinbase 确认失窃的是公司资金。外界关注的约八千万美元来自对链上提款的估算，不能据此认定为公司确认的净损失。</p>
+<blockquote>
+<p><strong>影响</strong>　跟进事件时，应分别记录公司公告和外部估算。　<strong>背景</strong> 一笔资金流出可以在链上看到，资产归属和最终损失还要另行核对。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.8" aria-label="编辑评分"></meter> 编辑评分 7.8/10　Hacker News 帖子积分 284，111 条评论。 <a href="https://news.ycombinator.com/item?id=51049880">热度依据</a></p>
+<p>北京时间 2026-12-25 22:24　<a href="https://crypto.news/coinbase-confirms-corporate-funds-theft/">原文</a></p>
+</section><section id="story5"><small>NO. 05</small><h3>KDE 设计提案把材质、动效和图标放在一起讨论</h3><p>尼科洛·韦内兰迪在文章中介绍了名为 Tokamak 的设计提案，逐项解释界面材质、图标和动画怎样配合，以及开发者如何实现这些效果。</p>
+<blockquote>
+<p><strong>影响</strong>　桌面应用开发者可以借此检查自家控件的交互是否一致。　<strong>背景</strong> 文章发表于二十四日，本期进入社区讨论，方案尚不能代表正式版本。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.0" aria-label="编辑评分"></meter> 编辑评分 7.0/10　Hacker News 帖子积分 138，79 条评论。 <a href="https://news.ycombinator.com/item?id=51046184">热度依据</a></p>
+<p>北京时间 2026-12-25 12:38　<a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/">原文</a></p>
+</section><h2 id="s5">GitHub 热点</h2><section id="story6"><small>NO. 06</small><h3>把编程助手带到手机上</h3><p><code>ccch1mneyyy/dsh-Go</code>　·　<meter min="0" max="10" value="8.4" aria-label="编辑评分"></meter> 编辑评分 8.4/10　GitHub 趋势榜第 1，当日新增 2,386 Star。 <a href="https://reporadar.spreix.com/reports/daily/2026-12-25">热度依据</a></p>
+<p>这个项目让用户在手机本机运行编程助手，也提供从手机控制电脑的入口。离开工位后，用户可以从手机接续一项正在处理的开发任务。</p>
+<blockquote>
+<p><strong>影响</strong>　移动办公时可以按任务选择本地执行或远程操作。　<strong>背景</strong> 手机上看到同一个界面，计算和文件访问却可能发生在不同设备上。</p>
+</blockquote>
+<p>北京时间 2026-12-25 08:00　<a href="https://github.com/ccch1mneyyy/dsh-Go">原文</a></p>
+</section><section id="story7"><small>NO. 07</small><h3>阿里把规则检查与模型审查放进同一条流程</h3><p><code>alibaba/open-code-review</code>　·　<meter min="0" max="10" value="8.3" aria-label="编辑评分"></meter> 编辑评分 8.3/10　GitHub 趋势榜第 3，当日新增 455 Star。 <a href="https://reporadar.spreix.com/reports/daily/2026-12-25">热度依据</a></p>
+<p>这套代码审查工具先用明确的规则检查多种语言中的常见问题，再结合模型理解改动上下文，把审查意见定位到具体代码行。</p>
+<blockquote>
+<p><strong>影响</strong>　评估团队可以分别统计规则和模型给出的有效意见。　<strong>背景</strong> 代码格式可以机械检查，判断改动是否符合业务约定则需要更多上下文。</p>
+</blockquote>
+<p>北京时间 2026-12-25 08:00　<a href="https://github.com/alibaba/open-code-review">原文</a></p>
+</section><section id="story8"><small>NO. 08</small><h3>用 MLflow 追踪一次智能体调用</h3><p><code>mlflow/mlflow</code>　·　<meter min="0" max="10" value="8.2" aria-label="编辑评分"></meter> 编辑评分 8.2/10　GitHub 趋势榜第 4，当日新增 95 Star。 <a href="https://reporadar.spreix.com/reports/daily/2026-12-25">热度依据</a></p>
+<p>这个开源平台把模型实验、智能体调用追踪和效果评估放在一起。开发者可以对照不同版本的运行记录，查看输出从哪一步开始发生变化。</p>
+<blockquote>
+<p><strong>影响</strong>　团队排查回答质量下降时，有机会缩小需要复查的范围。　<strong>背景</strong> 智能体常常连续调用多个工具，最终答案只能显示最后一步的结果。</p>
+</blockquote>
+<p>北京时间 2026-12-25 08:00　<a href="https://github.com/mlflow/mlflow">原文</a></p>
+</section><section id="story9"><small>NO. 09</small><h3>让编程助手在不同页面沿用同一套设计规则</h3><p><code>nextlevelbuilder/ui-ux-pro-max-skill</code>　·　<meter min="0" max="10" value="8.1" aria-label="编辑评分"></meter> 编辑评分 8.1/10　GitHub 趋势榜第 5，当日新增 1,963 Star。 <a href="https://reporadar.spreix.com/reports/daily/2026-12-25">热度依据</a></p>
+<p>这套技能把字体、色彩和布局选择整理成可检索的设计建议。制作预约页和确认页时，可以让编程助手沿用相同的按钮样式和文字层级。</p>
+<blockquote>
+<p><strong>影响</strong>　多页面产品可以少花时间反复校正视觉细节。　<strong>背景</strong> 同一项目此前已经入榜，这次更新的是社区关注数据。</p>
+</blockquote>
+<p>北京时间 2026-12-25 08:00　<a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">原文</a></p>
+</section><section id="story10"><small>NO. 10</small><h3>谷歌公开 Gemini 演示背后的提示词和脚本</h3><p><code>google-gemini/demolab</code>　·　<meter min="0" max="10" value="7.8" aria-label="编辑评分"></meter> 编辑评分 7.8/10　GitHub 趋势榜第 2，当日新增 882 Star。 <a href="https://reporadar.spreix.com/reports/daily/2026-12-25">热度依据</a></p>
+<p>谷歌把制作 Gemini 演示时使用的技能、提示词和脚本放到同一个仓库。开发者可以沿着演示步骤检查模型接到了哪些指令。</p>
+<blockquote>
+<p><strong>影响</strong>　团队评估新模型时，可以替换演示输入来检验结果能否复现。　<strong>背景</strong> 演示视频通常只留下最终画面，很难看出前期准备了多少材料。</p>
+</blockquote>
+<p>北京时间 2026-12-25 08:00　<a href="https://github.com/google-gemini/demolab">原文</a></p>
+</section><h2 id="s6">AI 前沿</h2><section id="story11"><small>NO. 11</small><h3>长文本生成反复绕圈，问题可能出在缓存切换</h3><p>研究者在九个混合模型家族中分析重复输出，发现清除部分注意力缓存、同时保留循环状态，会让两种记忆出现错位，并提出边界修正方法。</p>
+<blockquote>
+<p><strong>影响</strong>　推理团队可以把缓存切换前后的重复率单独列为测试项。　<strong>背景</strong> 混合架构同时使用两种历史信息，清理其中一种会改变它们的配合方式。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.4" aria-label="编辑评分"></meter> 编辑评分 8.4/10　Hugging Face 论文榜当日采样 12 次，综合第 1，出现率 92%。 <a href="https://trendoday.com/hugging-face/papers/2026/12/25">热度依据</a></p>
+<p>北京时间 2026-12-25 08:00　<a href="https://arxiv.org/abs/2612.32186">原文</a></p>
+</section><section id="story12"><small>NO. 12</small><h3>模型总分没变，答对的题却可能换了一批</h3><p>论文作者在后训练的多个中间版本上重复提问，逐条统计事实被正确回忆的概率。整体准确率相对稳定时，单个知识点的表现仍会反复升降。</p>
+<blockquote>
+<p><strong>影响</strong>　评测团队可以固定一批关键事实，单独跟踪每道题的变化。　<strong>背景</strong> 只比较训练前后的平均分，会把部分题目的进步与另一些题目的退步抵消。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.2" aria-label="编辑评分"></meter> 编辑评分 8.2/10　Hugging Face 论文榜当日采样 12 次，综合第 3，出现率 100%。 <a href="https://trendoday.com/hugging-face/papers/2026/12/25">热度依据</a></p>
+<p>北京时间 2026-12-25 08:00　<a href="https://arxiv.org/abs/2612.38888">原文</a></p>
+</section><section id="story13"><small>NO. 13</small><h3>WorldVerse 让不同镜头下的同一场景保持连贯</h3><p>研究团队把多个观察角度放在一起生成，尝试让相机绕路后仍能看见一致的场景。模型支持离散视角组合，也支持沿连续路线移动。</p>
+<blockquote>
+<p><strong>影响</strong>　制作虚拟场景时，可以用重访同一地点来测试画面是否稳定。　<strong>背景</strong> 连续播放流畅的短片，未必经得起从另一个方向重新观察。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.1" aria-label="编辑评分"></meter> 编辑评分 8.1/10　Hugging Face 论文榜当日采样 12 次，综合第 2，出现率 92%。 <a href="https://trendoday.com/hugging-face/papers/2026/12/25">热度依据</a></p>
+<p>北京时间 2026-12-25 08:00　<a href="https://arxiv.org/abs/2612.39578">原文</a></p>
+</section><section id="story14"><small>NO. 14</small><h3>Multivac 把方案迭代与验收分开</h3><p>研究者让智能体在循环中尝试改进候选方案，再由统一的验收环节判断结果。实验覆盖文字、图像、音视频和不同计算环境。</p>
+<blockquote>
+<p><strong>影响</strong>　开发团队可以先固定验收标准，再比较多轮修改是否真正有效。　<strong>背景</strong> 当修改方案和评价方案同时变化，性能提升来自哪里就很难辨认。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.4" aria-label="编辑评分"></meter> 编辑评分 7.4/10　Hugging Face 论文榜当日采样 12 次，综合第 5，出现率 83%。 <a href="https://trendoday.com/hugging-face/papers/2026/12/25">热度依据</a></p>
+<p>北京时间 2026-12-25 08:00　<a href="https://arxiv.org/abs/2612.39353">原文</a></p>
+</section><section id="story15"><small>NO. 15</small><h3>研究者把长期协作的智能体团队当成研究对象</h3><p>论文从组织分工出发讨论多个智能体怎样长期协作。作者提出五级工作层次和四个模块的参考架构，比较不同沟通和协调方式的表现。</p>
+<blockquote>
+<p><strong>影响</strong>　设计多智能体任务时，可以测试成员替换后团队能否接续工作。　<strong>背景</strong> 组织能否持续运转，取决于任务交接和共享记录等条件。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.2" aria-label="编辑评分"></meter> 编辑评分 7.2/10　Hugging Face 论文榜当日采样 12 次，综合第 4，出现率 83%。 <a href="https://trendoday.com/hugging-face/papers/2026/12/25">热度依据</a></p>
+<p>北京时间 2026-12-25 08:00　<a href="https://arxiv.org/abs/2612.31967">原文</a></p>
+</section><h2 id="s7">创新产品</h2><section id="story16"><small>NO. 16</small><h3>Rejigged 让旧积木有了新拼法</h3><p>作者从小时候的一套黄色装载机积木出发，尝试让模型根据手头已有的零件重新设计作品。他在发布帖中说，最初的提示词调整用了约两天。</p>
+<blockquote>
+<p><strong>影响</strong>　家里只有少量套装的玩家也能尝试重新利用现有零件。　<strong>背景</strong> 生成一张概念图很容易，限制零件数量后，能否拼出来才是关键。　<strong>社区观点</strong> 一位缩减了积木收藏的读者说，自己尤其喜欢重新利用旧零件的想法。 <a href="https://news.ycombinator.com/item?id=51052326">评论原文</a></p>
+</blockquote>
+<p><meter min="0" max="10" value="8.1" aria-label="编辑评分"></meter> 编辑评分 8.1/10　Hacker News 帖子积分 77，22 条评论。 <a href="https://news.ycombinator.com/item?id=51051252">热度依据</a></p>
+<p>北京时间 2026-12-26 00:49　<a href="https://rejigged.app/">原文</a></p>
+</section><section id="story17"><small>NO. 17</small><h3>Microsprite 在网页里画逐帧动画</h3><p>这款在线像素编辑器支持逐帧绘制动画，并能导出动图或精灵图集。创作者可以直接动手绘制，也可以让助手起草后再逐帧修改。</p>
+<blockquote>
+<p><strong>影响</strong>　独立开发者可以用同一份素材制作游戏资源和展示动图。　<strong>背景</strong> 游戏引擎通常需要按帧排列的图集，社交平台则更适合直接播放的文件。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.1" aria-label="编辑评分"></meter> 编辑评分 8.1/10　Hacker News 帖子积分 49，13 条评论。 <a href="https://news.ycombinator.com/item?id=51051388">热度依据</a></p>
+<p>北京时间 2026-12-26 01:03　<a href="https://microsprite.com/">原文</a></p>
+</section><section id="story18"><small>NO. 18</small><h3>在浏览器里拼装像素游戏</h3><p>Pixel Art Studio 的发布者把可视化配方、用 Rust 编写的引擎和 Lua 逻辑脚本放到同一个工作台，并提供直接发布作品的入口。</p>
+<blockquote>
+<p><strong>影响</strong>　做游戏原型时可以先验证玩法，再决定是否迁移到完整引擎。　<strong>背景</strong> 美术、逻辑和发布往往分散在不同工具里，切换成本对小作品尤其明显。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.5" aria-label="编辑评分"></meter> 编辑评分 7.5/10　Hacker News 帖子积分 80，52 条评论。 <a href="https://news.ycombinator.com/item?id=51048456">热度依据</a></p>
+<p>北京时间 2026-12-25 19:34　<a href="https://pixelart.studio/">原文</a></p>
+</section><section id="story19"><small>NO. 19</small><h3>Swift Native 用同一套 Swift 写法试做双端应用</h3><p>作者借助 React Native 的 Fabric 渲染器，让类似 SwiftUI 的界面描述同时跑在苹果和安卓手机上，演示还支持热更新。目前项目处于概念验证阶段。</p>
+<blockquote>
+<p><strong>影响</strong>　移动端团队可以先试验交互原型，再评估系统控件的兼容性。　<strong>背景</strong> 相同代码能运行，不代表两端的导航方式都符合用户习惯。　<strong>社区观点</strong> 有读者追问，为什么安卓端看起来也像苹果应用？ <a href="https://news.ycombinator.com/item?id=51049973">评论原文</a></p>
+</blockquote>
+<p><meter min="0" max="10" value="7.3" aria-label="编辑评分"></meter> 编辑评分 7.3/10　Hacker News 帖子积分 42，13 条评论。 <a href="https://news.ycombinator.com/item?id=51049676">热度依据</a></p>
+<p>北京时间 2026-12-25 22:02　<a href="https://github.com/cl3m/swift-native">原文</a></p>
+</section><section id="story20"><small>NO. 20</small><h3>Hacklab 为假期里写的小项目搭了个橱窗</h3><p>作者想把圣诞假期里开发者各自制作的小项目集中起来，做了一个适合浏览的作品展示页，并向社区征集大家正在做的东西。</p>
+<blockquote>
+<p><strong>影响</strong>　找灵感的开发者可以按作品浏览，观察别人从哪些小需求入手。　<strong>背景</strong> 独立作品散落在个人主页和讨论帖里，发布几天后就很难再次找到。　<strong>社区观点</strong> 一位读者说，自己一直希望有个集中浏览个人项目的地方。 <a href="https://news.ycombinator.com/item?id=51050530">评论原文</a></p>
+</blockquote>
+<p><meter min="0" max="10" value="6.8" aria-label="编辑评分"></meter> 编辑评分 6.8/10　Hacker News 帖子积分 16，4 条评论。 <a href="https://news.ycombinator.com/item?id=51050450">热度依据</a></p>
+<p>北京时间 2026-12-25 23:27　<a href="https://hacklab.so">原文</a></p>
+</section><h2 id="s8">科技人物</h2><section id="story21"><small>NO. 21</small><h3>Simon Willison 公开自己的插件发布流程</h3><p>西蒙·威利森把创建和发布 Datasette 插件的过程写成教程，从项目模板起步，再用 GitHub Actions 处理自动化步骤，解释了自己如何复用发布流程。</p>
+<blockquote>
+<p><strong>影响</strong>　经常维护小工具的人可以把每次发版都要重复的步骤写进模板。　<strong>背景</strong> 这是作者在十二月连续撰写的 Datasette 系列文章之一。</p>
+</blockquote>
+<p><meter min="0" max="10" value="8.1" aria-label="编辑评分"></meter> 编辑评分 8.1/10　作者博客当天发布，未提供公开互动数。 <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">热度依据</a></p>
+<p>北京时间 2026-12-25 19:31　<a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">原文</a></p>
+</section><section id="story22"><small>NO. 22</small><h3>Erik Hellman 为偶尔修改远程文件做了一个编辑器</h3><p>埃里克·赫尔曼说，自己只想快速查看不同项目里的文件，做几处小改动。他借助 Claude 做出 Kiri，支持通过 SSH 打开远程文件，并提供快速搜索。</p>
+<blockquote>
+<p><strong>影响</strong>　维护多个小项目的人可以按修改频率选择工具。　<strong>背景</strong> 作者明确把它定位为轻量编辑器，没有打算替代完整开发环境。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.5" aria-label="编辑评分"></meter> 编辑评分 7.5/10　Hacker News 帖子积分 56，48 条评论。 <a href="https://news.ycombinator.com/item?id=51051509">热度依据</a></p>
+<p>北京时间 2026-12-26 01:15　<a href="https://github.com/ErikHellman/kiri/">原文</a></p>
+</section><section id="story23"><small>NO. 23</small><h3>苹果开发者谈代码生成如何改变软件竞争</h3><p>史蒂文·特劳顿史密斯在个人文章中提出，当助手能快速复刻软件功能时，以往靠实现难度保持的领先可能缩小。他也讨论了开发工具的前景。</p>
+<blockquote>
+<p><strong>影响</strong>　产品团队可以盘点哪些优势来自功能，哪些来自长期服务。　<strong>背景</strong> 这篇文章二十四日发布，本期在社区引发讨论，文中预测是作者个人判断。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.4" aria-label="编辑评分"></meter> 编辑评分 7.4/10　Hacker News 帖子积分 174，177 条评论。 <a href="https://news.ycombinator.com/item?id=51054158">热度依据</a></p>
+<p>北京时间 2026-12-26 05:29　<a href="https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era">原文</a></p>
+</section><section id="story24"><small>NO. 24</small><h3>Tim Morgan 回顾六年 Ruby 编译器开发</h3><p>蒂姆·摩根回顾了自己和贡献者开发 Natalie 编译器的六年经历。他说，借助编程助手把项目改写成 Rust 后，兼容性和性能都有改善。</p>
+<blockquote>
+<p><strong>影响</strong>　阅读这份复盘时，可以把作者的体验和独立性能测试分开看。　<strong>背景</strong> 编译器既要生成可执行代码，也要尽量保留原语言的行为。</p>
+</blockquote>
+<p><meter min="0" max="10" value="7.2" aria-label="编辑评分"></meter> 编辑评分 7.2/10　Hacker News 帖子积分 121，74 条评论。 <a href="https://news.ycombinator.com/item?id=51053272">热度依据</a></p>
+<p>北京时间 2026-12-26 04:05　<a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">原文</a></p>
+</section><section id="story25"><small>NO. 25</small><h3>Ryan Seys 用 Ruby 写出能编译自身的编译器</h3><p>作者在圣诞节分享了借助人工智能开发的 Zr。它从 Ruby 代码直接生成 ARM64 汇编，并能生成苹果平台的可执行文件，作者称它已经能编译自身。</p>
+<blockquote>
+<p><strong>影响</strong>　学习编译器的人可以沿着源码追踪一段程序如何变成机器指令。　<strong>背景</strong> 能够编译自身是一个里程碑，完整兼容 Ruby 仍要靠更广泛的程序测试。　<strong>社区观点</strong> 一位读者建议引入 CORE-MATH，以减少三角函数实现的平台差异。 <a href="https://news.ycombinator.com/item?id=51054793">评论原文</a></p>
+</blockquote>
+<p><meter min="0" max="10" value="7.2" aria-label="编辑评分"></meter> 编辑评分 7.2/10　Hacker News 帖子积分 18，3 条评论。 <a href="https://news.ycombinator.com/item?id=51054032">热度依据</a></p>
+<p>北京时间 2026-12-26 05:17　<a href="https://github.com/ryanseys/zr">原文</a></p>
+</section><h2 id="s9">数据说明</h2><blockquote>
+<p><strong>榜单说明</strong> 补编范围为北京时间 12 月 25 日 08:00 至 26 日 08:00。社区时间为投稿时间，含旧文新讨论。积分和评论取自 26 日补采快照，可能包含截点后的互动。GitHub 与论文采用 25 日历史榜，08:00 标记统计日起点，不代表发布时间。榜单以编辑评分排序，原始榜位单列。人物栏收录本人发文及开发者自述，缺少公开互动数据时明确标记。</p>
+</blockquote>
+<nav><a href="2026-12-25.html">上一期　2026-12-25</a><a href="2026-12-27.html">下一期　2026-12-27</a></nav></article></div></main><footer>技术资讯　 /　 北京时间　 ·　 <a href="https://github.com/chzm/tech-news-docs">GitHub 原稿库</a></footer></body></html>
