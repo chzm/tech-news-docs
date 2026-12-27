@@ -22,13 +22,22 @@ function label(){theme.textContent=getComputedStyle(document.body).colorScheme==
 label();theme.addEventListener('click',label);
 const stories=[...document.querySelectorAll('details')];
 if(stories.length){
- const btn=document.createElement('button');theme.before(btn);
+ const btn=document.createElement('button');btn.id='expand';theme.before(btn);
  const refresh=()=>btn.textContent=stories.every(d=>d.open)?'全部收起':'全部展开';
  btn.onclick=()=>{const open=!stories.every(d=>d.open);stories.forEach(d=>d.open=open);refresh()};
  stories.forEach(d=>d.addEventListener('toggle',refresh));refresh();
  function jump(){const d=document.getElementById(location.hash.slice(1));if(d?.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
  window.addEventListener('hashchange',jump);jump();
  const links=[...document.querySelectorAll('aside a[href^="#"]')];
- function mark(){let current=links.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=100).pop()||links[0];links.forEach(a=>a.classList.toggle('active',a===current))}
- mark();window.addEventListener('scroll',mark,{passive:true});
+ const rail=document.querySelector('aside');
+ function mark(){
+   const line=rail.offsetHeight+26;
+   const current=links.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=line).pop();
+   links.forEach(a=>{
+     a.classList.toggle('active',a===current);
+     if(a===current)a.setAttribute('aria-current','location');
+     else a.removeAttribute('aria-current');
+   });
+ }
+ mark();window.addEventListener('scroll',mark,{passive:true});window.addEventListener('resize',mark);
 }
