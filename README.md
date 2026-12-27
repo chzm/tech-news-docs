@@ -1,4 +1,4 @@
-[打开技术资讯阅读版 →](https://chzm.github.io/tech-news-docs/)
+[打开技术资讯阅读版 →](https://chzm.github.io/tech-news-docs/) · [Gitee 镜像](https://gitee.com/chenzm_186/tech-news-docs)
 
 # 技术资讯日报
 
