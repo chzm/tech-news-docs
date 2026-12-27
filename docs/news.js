@@ -17,3 +17,18 @@ if(el('#data')){
  }
  el('input').oninput=el('select').onchange=filter;
 }
+const theme=el('#theme');
+function label(){theme.textContent=getComputedStyle(document.body).colorScheme==='dark'?'浅色模式':'深色模式'}
+label();theme.addEventListener('click',label);
+const stories=[...document.querySelectorAll('details')];
+if(stories.length){
+ const btn=document.createElement('button');theme.before(btn);
+ const refresh=()=>btn.textContent=stories.every(d=>d.open)?'全部收起':'全部展开';
+ btn.onclick=()=>{const open=!stories.every(d=>d.open);stories.forEach(d=>d.open=open);refresh()};
+ stories.forEach(d=>d.addEventListener('toggle',refresh));refresh();
+ function jump(){const d=document.getElementById(location.hash.slice(1));if(d?.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+ window.addEventListener('hashchange',jump);jump();
+ const links=[...document.querySelectorAll('aside a[href^="#"]')];
+ function mark(){let current=links.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<=100).pop()||links[0];links.forEach(a=>a.classList.toggle('active',a===current))}
+ mark();window.addEventListener('scroll',mark,{passive:true});
+}
