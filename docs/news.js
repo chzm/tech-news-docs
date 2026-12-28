@@ -13,6 +13,11 @@ if(el('#data')){
  a.hidden=!!((kind&&a.dataset.kind!==kind)||!data[a.getAttribute('href')].toLowerCase().includes(q));
  if(!a.hidden)count++;
  });
+ document.querySelectorAll('.period').forEach(group=>{
+ const matches=group.querySelectorAll('.issue:not([hidden])').length;
+ group.hidden=!!((kind&&kind!==group.dataset.period)||(q&&!matches));
+ if(kind||q)group.open=true;
+ });
  el('#count').textContent=count?'共 '+count+' 期':'暂无匹配文章，请试试其他关键词或周期。';
  }
  el('input').oninput=el('select').onchange=filter;
@@ -20,7 +25,7 @@ if(el('#data')){
 const theme=el('#theme');
 function label(){theme.textContent=getComputedStyle(document.body).colorScheme==='dark'?'浅色模式':'深色模式'}
 label();theme.addEventListener('click',label);
-const stories=[...document.querySelectorAll('details')];
+const stories=[...document.querySelectorAll('details[id^=story]')];
 if(stories.length){
  const btn=document.createElement('button');btn.id='expand';theme.before(btn);
  const refresh=()=>btn.textContent=stories.every(d=>d.open)?'全部收起':'全部展开';
